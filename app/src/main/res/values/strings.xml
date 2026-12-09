@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wifi IP Changer</string>
+    <string name="your_ip">IP បច្ចុប្បន្នរបស់អ្នក</string>
+    <string name="generate">GENERATE IP ថ្មី</string>
+    <string name="import_configs">បញ្ចូល Server (.conf)</string>
+    <string name="disconnect">ផ្តាច់ VPN (ត្រឡប់ទៅ IP ដើម)</string>
+    <string name="clear_configs">លុប Server ទាំងអស់</string>
+    <string name="checking">កំពុងពិនិត្យ IP…</string>
+    <string name="ready">រួចរាល់</string>
+    <string name="no_configs">មិនទាន់មាន Server ទេ។ សូមចុច \"បញ្ចូល Server\" មុនសិន។</string>
+    <string name="permission_denied">អ្នកមិនបានអនុញ្ញាត VPN ទេ</string>
+    <string name="connecting">កំពុងភ្ជាប់ទៅ %1$s…</string>
+    <string name="connected">បានភ្ជាប់តាម %1$s</string>
+    <string name="disconnected">បានផ្តាច់ VPN (IP ដើម)</string>
+    <string name="error">មានបញ្ហា៖ %1$s</string>
+    <string name="ip_error">មិនអាចទាញ IP បានទេ</string>
+    <string name="server_count">Server ដែលមាន៖ %1$d</string>
+    <string name="imported">បានបញ្ចូល %1$d, ខុសទម្រង់ %2$d</string>
+</resources>

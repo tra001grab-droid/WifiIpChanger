@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,3 +26,11 @@ jobs:
         with:
           name: WifiIpChanger-apk
           path: app/build/outputs/apk/debug/*.apk
+      - name: Publish APK to apk branch (direct download link)
+        run: |
+          mkdir out && cp app/build/outputs/apk/debug/app-debug.apk out/WifiIpChanger.apk
+          cd out
+          git init -q -b apk
+          git add .
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "APK ${GITHUB_SHA::7}"
+          git push -f https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} apk

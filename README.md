@@ -31,3 +31,6 @@ App ត្រូវការ server យ៉ាងតិច ២ ដើម្បី
 ## ទាញ APK ពី GitHub (មិនចាំបាច់ Android Studio)
 រាល់ពេល push ទៅ `main` GitHub Actions នឹង build APK ដោយស្វ័យប្រវត្តិ។
 ចូល tab **Actions** → ជ្រើស run ចុងក្រោយ → ទាញ **WifiIpChanger-apk** នៅខាងក្រោម។
+
+**តំណទាញ APK ផ្ទាល់ (ថ្មីបំផុតជានិច្ច):**
+https://github.com/tra001grab-droid/WifiIpChanger/raw/apk/WifiIpChanger.apk
